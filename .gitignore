@@ -1,0 +1,22 @@
+# --- Frontend (React) ---
+node_modules/
+.pnp
+.pnp.js
+dist/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Backend (Python) ---
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.env
+
+# --- Almacenamiento local de la App ---
+storage/
+*.db
+*.sqlite3
